@@ -1,0 +1,76 @@
+{
+  "name": "Transaction",
+  "type": "object",
+  "properties": {
+    "transaction_id": {
+      "type": "string",
+      "description": "Unique transaction identifier"
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "payment",
+        "deposit",
+        "withdrawal"
+      ],
+      "description": "Type of transaction"
+    },
+    "payer_wallet_id": {
+      "type": "string",
+      "description": "Source wallet ID"
+    },
+    "payee_wallet_id": {
+      "type": "string",
+      "description": "Destination wallet ID"
+    },
+    "amount": {
+      "type": "number",
+      "description": "Transaction amount"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "success",
+        "failed",
+        "pending"
+      ],
+      "default": "pending",
+      "description": "Transaction status"
+    },
+    "merchant_name": {
+      "type": "string",
+      "description": "Name of merchant involved"
+    },
+    "user_name": {
+      "type": "string",
+      "description": "Name of user involved"
+    },
+    "description": {
+      "type": "string",
+      "description": "Transaction description"
+    },
+    "metadata": {
+      "type": "object",
+      "description": "Additional transaction details",
+      "properties": {
+        "terminal_id": {
+          "type": "string"
+        },
+        "receipt_number": {
+          "type": "string"
+        },
+        "notes": {
+          "type": "string"
+        }
+      }
+    }
+  },
+  "required": [
+    "transaction_id",
+    "type",
+    "payer_wallet_id",
+    "payee_wallet_id",
+    "amount",
+    "status"
+  ]
+}

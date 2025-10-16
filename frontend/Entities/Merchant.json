@@ -1,0 +1,48 @@
+{
+  "name": "Merchant",
+  "type": "object",
+  "properties": {
+    "business_name": {
+      "type": "string",
+      "description": "Name of the merchant business"
+    },
+    "wallet_id": {
+      "type": "string",
+      "description": "Reference to merchant's wallet"
+    },
+    "terminal_id": {
+      "type": "string",
+      "description": "POS terminal identifier"
+    },
+    "auto_onboarded": {
+      "type": "boolean",
+      "default": true,
+      "description": "Whether merchant was auto-onboarded"
+    },
+    "owner_email": {
+      "type": "string",
+      "description": "Email of merchant owner"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "active",
+        "suspended",
+        "pending"
+      ],
+      "default": "active"
+    },
+    "address": {
+      "type": "string",
+      "description": "Business address"
+    },
+    "phone": {
+      "type": "string",
+      "description": "Business phone number"
+    }
+  },
+  "required": [
+    "business_name",
+    "terminal_id"
+  ]
+}

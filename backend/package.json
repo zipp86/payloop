@@ -1,0 +1,25 @@
+{
+  "name": "payloop-backend",
+  "version": "1.0.0",
+  "description": "Serverless backend for PayLoop payment platform, deployed on Vercel.",
+  "type": "module",
+  "scripts": {
+    "dev": "vercel dev",
+    "start": "vercel dev"
+  },
+  "dependencies": {
+    "uuid": "^9.0.1",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2",
+    "dotenv": "^16.4.5",
+    "fs-extra": "^11.2.0",
+    "dayjs": "^1.11.11"
+  },
+  "devDependencies": {
+    "vercel": "^39.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT"
+}

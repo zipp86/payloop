@@ -1,0 +1,43 @@
+{
+  "name": "Wallet",
+  "type": "object",
+  "properties": {
+    "user_id": {
+      "type": "string",
+      "description": "Reference to user who owns this wallet"
+    },
+    "balance": {
+      "type": "number",
+      "default": 0,
+      "description": "Current wallet balance"
+    },
+    "qr_token": {
+      "type": "string",
+      "description": "Unique QR code identifier for this wallet"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "active",
+        "frozen",
+        "suspended"
+      ],
+      "default": "active",
+      "description": "Wallet status"
+    },
+    "wallet_type": {
+      "type": "string",
+      "enum": [
+        "user",
+        "merchant"
+      ],
+      "default": "user",
+      "description": "Type of wallet"
+    }
+  },
+  "required": [
+    "user_id",
+    "qr_token",
+    "wallet_type"
+  ]
+}
